@@ -1,6 +1,7 @@
 <h1 align="center">Muhammad Hanzla</h1>
 <p align="center"><strong>Software Developer</strong> · Full-stack web applications · Dashboards · Automation</p>
 <p align="center">Open to software development roles.</p>
+<p align="center"><a href="https://portfolio-production-db0b773d.up.railway.app"><strong>Visit my live portfolio ↗</strong></a></p>
 
 I build applications around the work people need to get done. My recent projects cover staff operations, file processing, student housing, and content publishing.
 
